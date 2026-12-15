@@ -1,0 +1,51 @@
+{
+  "lastUpdated": 1797334290388,
+  "plugins": [
+    {
+      "pluginId": "plugin_01ELeEPiHbDwT1htHXxMUCCr",
+      "name": "find-skills",
+      "description": "Helps users discover and install agent skills when they ask questions like \"how do I do X\", \"find a skill for X\", \"is there a skill that can...\", or express interest in extending capabilities. This skill should be used when the user is looking for functionality that might exist as an installable skill.",
+      "version": "0001",
+      "updatedAt": "2026-11-15T06:42:27.221408Z",
+      "marketplaceName": "My Uploads",
+      "installationPreference": "available",
+      "marketplaceKind": "account_uploads"
+    },
+    {
+      "pluginId": "plugin_01RxxuDnDxRbeEcDWxVUEgvn",
+      "name": "realism-first-visual-generation",
+      "description": "Build concise, production-ready image and video prompts for realistic, natural-looking visual generations, especially Google Flow/Veo-style clips and reference-led commercial creative. Protect exact people, products, packaging, artwork and scene continuity; avoid generic AI-looking styling, over-prompting and physically impossible action.",
+      "version": "0001",
+      "updatedAt": "2026-11-05T00:32:02.949948Z",
+      "marketplaceName": "My Uploads",
+      "installationPreference": "available",
+      "marketplaceKind": "account_uploads"
+    },
+    {
+      "pluginId": "plugin_01SjsgFREvXuDUUTX2JB43No",
+      "name": "cinedance-block-library",
+      "description": "CINEDANCE block library for building realistic AI video-generation prompts (Seedance, Higgsfield and similar) from a short brief plus block codes. Assembles the full production prompt — Karima's face lock and body, camera systems (handheld, rig, POV, tripod), optics, grade, wind/rain/water, integration, realism and physics rules, acting, sound, and trick-specific bans. Use WHENEVER the user sends a TRICK / FORMAT / ASSETS / BLOCKS brief, lists codes like FACE, CAM-RIG, OPT-WIDE, GRADE-LOCK or ST",
+      "version": "0002",
+      "updatedAt": "2026-11-05T00:32:09.589613Z",
+      "marketplaceName": "My Uploads",
+      "installationPreference": "available",
+      "marketplaceKind": "account_uploads"
+    },
+    {
+      "pluginId": "plugin_01JDeXWVDGBcvjLeLqQwb5bB",
+      "name": "c21dd3e3-2c37-4d53-a75a-a465de3f3f6e",
+      "description": "Remotion video creation skills — best practices, animations, audio, captions, 3D, and more for building programmatic videos with React.",
+      "version": "0002",
+      "updatedAt": "2026-09-29T17:06:17.626535Z",
+      "marketplaceName": "anthropic-plugin-directory",
+      "installationPreference": "available",
+      "marketplaceKind": "other_catalog"
+    }
+  ],
+  "checkedIds": [
+    "plugin_01ELeEPiHbDwT1htHXxMUCCr",
+    "plugin_01RxxuDnDxRbeEcDWxVUEgvn",
+    "plugin_01SjsgFREvXuDUUTX2JB43No",
+    "plugin_01JDeXWVDGBcvjLeLqQwb5bB"
+  ]
+}
